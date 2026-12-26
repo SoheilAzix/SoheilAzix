@@ -12,9 +12,9 @@
 
 *Turning Geospatial Data into Smart Solutions*
 
-\<img src="[https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge](https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge](https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge](https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge)"/>
-
-
+\<img src="[https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge](https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge)" alt="GeoAI"/>
+\<img src="[https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge](https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge)" alt="Remote Sensing"/>
+\<img src="[https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge](https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge)" alt="GIS"/>
 
 \</div>
 
@@ -46,15 +46,19 @@ I am particularly interested in transforming complex spatial datasets into meani
 
 ### Programming & Development
 
-\<img src="[https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github&theme=dark](https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github&theme=dark](https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github\&theme=dark)" alt="Programming Skills"/>
 
 ### GIS & Remote Sensing
 
-\<img src="[https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white](https://img.shields.io/badge/QGIS-589632?style=for-the-badge\&logo=qgis\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge](https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/ENVI-245A80?style=for-the-badge](https://img.shields.io/badge/ENVI-245A80?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge](https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge](https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white](https://img.shields.io/badge/QGIS-589632?style=for-the-badge\&logo=qgis\&logoColor=white)" alt="QGIS"/> \<img src="[https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge](https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge)" alt="ArcGIS"/> \<img src="[https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge)" alt="Google Earth Engine"/> \<img src="[https://img.shields.io/badge/ENVI-245A80?style=for-the-badge](https://img.shields.io/badge/ENVI-245A80?style=for-the-badge)" alt="ENVI"/> \<img src="[https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge](https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge)" alt="Global Mapper"/> \<img src="[https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge](https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge)" alt="Civil 3D"/>
 
 ### Geospatial Technologies
 
-\<img src="[https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge](https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge](https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Photogrammetry-286D8C?style=for-the-badge](https://img.shields.io/badge/Photogrammetry-286D8C?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Geospatial_Data-00A896?style=for-the-badge](https://img.shields.io/badge/Geospatial_Data-00A896?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge](https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge)" alt="GeoAI"/>
+\<img src="[https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge](https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge)" alt="Spatial Analysis"/>
+\<img src="[https://img.shields.io/badge/Photogrammetry-286D8C?style=for-the-badge](https://img.shields.io/badge/Photogrammetry-286D8C?style=for-the-badge)" alt="Photogrammetry"/>
+\<img src="[https://img.shields.io/badge/Geospatial_Data-00A896?style=for-the-badge](https://img.shields.io/badge/Geospatial_Data-00A896?style=for-the-badge)" alt="Geospatial Data"/>
+\<img src="[https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge)" alt="Machine Learning"/>
 
 \</div>
 
@@ -64,13 +68,13 @@ I am particularly interested in transforming complex spatial datasets into meani
 
 \<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=SoheilAzix&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=SoheilAzix\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=FFFFFF)"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=SoheilAzix&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=SoheilAzix\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=FFFFFF)" alt="GitHub Statistics"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=FFFFFF)"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=FFFFFF)" alt="Top Languages"/>
 
 \<br/>
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=SoheilAzix&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=SoheilAzix\&theme=tokyonight\&hide_border=true\&background=0D1117)"/>
+\<img width="90%" src="[https://streak-stats.demolab.com?user=SoheilAzix&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=SoheilAzix\&theme=tokyonight\&hide_border=true\&background=0D1117)" alt="GitHub Streak"/>
 
 \</div>
 
@@ -80,15 +84,7 @@ I am particularly interested in transforming complex spatial datasets into meani
 
 \<div align="center">
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)"
-&#x20;   srcset="[https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake-dark.svg](https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake-dark.svg)">
-&#x20; \<source media="(prefers-color-scheme: light)"
-&#x20;   srcset="[https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg](https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg)">
-&#x20; \<img alt="GitHub Contribution Snake"
-&#x20;   src="[https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg](https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg)"
-&#x20;   width="100%">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake-dark.svg](https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg](https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg)">   \<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg](https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg)" width="100%"> \</picture>
 
 \</div>
 
@@ -123,7 +119,7 @@ Spatial accessibility to essential urban services across Tehran's 22 municipal d
 
 ### PROJECT 02
 
-\<img src="[https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-02.png](https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-02.png)" width="100%" alt="Remote Sensing"/>
+\<img src="[https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-02.png](https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-02.png)" width="100%" alt="Multi-Temporal Remote Sensing"/>
 
 **Multi-Temporal Remote Sensing**
 
@@ -164,7 +160,7 @@ Spatially validated machine learning for urban land-cover mapping.
 
 ### PROJECT 05
 
-\<img src="[https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-05.png](https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-05.png)" width="100%" alt="Environmental Inequality"/>
+\<img src="[https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-05.png](https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-05.png)" width="100%" alt="Environmental Inequality Analysis"/>
 
 **Environmental Inequality Analysis**
 
@@ -205,7 +201,7 @@ The workflow integrates spatial data collection, network analysis, proximity ass
 
 **Technologies & Methods**
 
-`Python` `QGIS` `ArcGIS Pro` `OpenStreetMap` `Overpass API` `Network Analysis` `Dijkstra's Algorithm` `MCDA`
+`Python` `QGIS` `ArcGIS` `OpenStreetMap` `Overpass API` `Network Analysis` `MCDA`
 
 **My Contribution**
 
@@ -237,7 +233,7 @@ The project uses satellite observations from Sentinel-2 and Landsat to investiga
 
 **My Contribution**
 
-Contributed as a full collaborative team member to the development and implementation of the remote sensing and raster GIS workflow.
+Contributed as a collaborative team member to the development and implementation of the remote sensing and raster GIS workflow.
 
 **Key Project Outputs**
 
@@ -252,13 +248,13 @@ Contributed as a full collaborative team member to the development and implement
 
 ### 03. Urban Change Detection
 
-**Deep Learning-Based Urban Change Detection in Tehran**
+**Urban Change Detection in Tehran**
 
 **Overview**
 
 A GeoAI research project investigating spatial and temporal urban changes in Tehran using Sentinel-2 Level-2A satellite imagery.
 
-The workflow combines satellite image preparation, spectral-index analysis, machine learning, deep learning, and evaluation methodologies to investigate urban growth and land-cover transitions.
+The workflow combines satellite image preparation, spectral-index analysis, machine learning, and change detection methodologies to investigate urban growth and land-cover transitions.
 
 **Technologies & Methods**
 
@@ -266,13 +262,13 @@ The workflow combines satellite image preparation, spectral-index analysis, mach
 
 **My Contribution**
 
-Participated as a full collaborative team member in the development of geospatial workflows and the integration of Earth observation and intelligent spatial analysis methods.
+Participated as a collaborative team member in the development of geospatial workflows and the integration of Earth observation and intelligent spatial analysis methods.
 
 **Key Project Components**
 
 - Satellite imagery preparation.
 - Spectral-index analysis.
-- Machine learning and deep learning workflows.
+- Machine learning workflows.
 - Change detection evaluation.
 
 [Explore Project 03 →](https://github.com/ReyhanehKhodashenas2003/tehran-urban-change-detection)
@@ -317,23 +313,22 @@ Responsible for the Software role within the collaborative research team, contri
 
 A geospatial research project examining environmental conditions and environmental inequality across 375 neighborhoods in Tehran.
 
-The workflow integrates raster-derived environmental indicators, neighborhood boundaries, and population-related datasets to develop a reproducible environmental assessment framework.
+The workflow integrates raster-derived environmental indicators, neighborhood boundaries, and population-related datasets to develop an environmental assessment framework.
 
 **Technologies & Methods**
 
-`Python` `QGIS` `GeoPandas` `Rasterio` `NumPy` `Pandas` `Remote Sensing` `Spatial Statistics` `Moran's I` `LISA`
+`Python` `QGIS` `GeoPandas` `Rasterio` `NumPy` `Pandas` `Remote Sensing` `Spatial Statistics`
 
 **My Contribution**
 
-Participated as a full collaborative team member in the geospatial data processing, spatial analysis, and environmental assessment workflow.
+Participated as a collaborative team member in the geospatial data processing, spatial analysis, and environmental assessment workflow.
 
 **Key Project Components**
 
 - Neighborhood-level environmental assessment.
 - Environmental Quality Index (EQI).
 - Vegetation and thermal condition analysis.
-- Spatial autocorrelation assessment.
-- Environmental inequality mapping.
+- Spatial analysis and environmental inequality mapping.
 
 [Explore Project 05 →](https://github.com/erfandousti9405-svg/GeoAI-Project-03---Environmental-Inequality-Analysis-in-Tehran-Neighborhoods)
 
@@ -378,7 +373,10 @@ Geospatial data analysis and intelligent spatial modeling.
 
 Satellite imagery analysis and Earth observation.
 
-\</td> \</tr> \<tr> \<td width="50%" align="center">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" align="center">
 
 ### 🗺️ GIS Applications
 
@@ -404,7 +402,7 @@ Digital terrain analysis, photogrammetry and 3D mapping.
 \<div align="center">
 
 \<a href="[https://github.com/SoheilAzix](https://github.com/SoheilAzix)">
-\<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)"/>
+\<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>
 \</a>
 
 \<br/>\<br/>
