@@ -1,3 +1,16 @@
+# SOHEIL AZIMI
+
+### 🎓 Geomatics Engineering Student
+**Shahid Beheshti University**
+
+### GeoAI & Spatial Intelligence | Remote Sensing | GIS
+
+*Turning Geospatial Data into Smart Solutions*
+
+![GeoAI](https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge)
+![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge)
+![GIS](https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge)
+
 &#x20;\<div align="center">
 
 \<img src="./assets/cover.png" width="100%" alt="GeoAI Geomatics Banner"/>
