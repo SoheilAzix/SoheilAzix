@@ -5,19 +5,20 @@
 
 # SOHEIL AZIMI
 
-### 🎓 GEOMATICS ENGINEERING STUDENT
+### GEOMATICS ENGINEERING STUDENT
 **Shahid Beheshti University**
 
-### GeoAI | Geospatial Intelligence | GIS | Front-End Development
+### GeoAI | WebGIS | Geoportal Development | Geospatial Intelligence
 
 *Transforming Geospatial Data into Intelligent Digital Solutions*
 
 <br/>
 
 <img src="https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Front_End-Development-7B61FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WebGIS-008F83?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Geoportal-087EAB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Remote_Sensing-245A80?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Front_End-7B61FF?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -35,63 +36,82 @@
 
 ## 👨‍🚀 About Me
 
-I am a **Geomatics Engineering student at Shahid Beheshti University**, passionate about GeoAI, Geospatial Intelligence, Remote Sensing, Geographic Information Systems, and Front-End Development.
+I am a **Geomatics Engineering student at Shahid Beheshti University**, specializing in GeoAI, Geospatial Intelligence, WebGIS, Geoportal Development, GIS, and Remote Sensing.
 
-My academic and technical interests focus on integrating geospatial technologies, satellite Earth observation, spatial data science, and programming to develop intelligent solutions for real-world challenges.
+I have professional expertise in designing and developing interactive **WebGIS applications and Geoportals**, combining geospatial technologies, spatial data visualization, web-based mapping, and modern Front-End technologies.
 
-Alongside my geospatial background, I work on **Front-End Development**, creating modern, responsive, and interactive web interfaces using HTML, CSS, and JavaScript.
+My technical interests include Artificial Intelligence, Machine Learning, Satellite Image Processing, Spatial Analysis, Python Programming, and Front-End Development.
 
-I am particularly interested in combining geospatial knowledge with modern web technologies to create practical digital solutions and transform complex spatial datasets into meaningful insights.
+I am passionate about building intelligent geospatial systems that transform complex spatial datasets into interactive digital solutions.
 
-### 🎯 Areas of Interest
+### 🎯 Areas of Expertise
 
-- 🌍 Geospatial Intelligence & Spatial Analysis
-- 🛰️ Satellite Remote Sensing & Earth Observation
-- 🤖 GeoAI & Machine Learning
-- 🗺️ Geographic Information Systems (GIS)
+- 🌍 GeoAI & Geospatial Intelligence
+- 🌐 WebGIS Application Development
+- 🗺️ Professional Geoportal Development
+- 🛰️ Remote Sensing & Earth Observation
+- 🤖 Machine Learning & Spatial Intelligence
 - 💻 Front-End Development
-- 🌐 Responsive Web Design & Interactive Interfaces
+- 📊 Geospatial Data Visualization
+- 🌱 Environmental & Urban Spatial Analysis
 - 🐍 Python & Geospatial Programming
-- 🌱 Environmental Monitoring & Vegetation Analysis
-- 🏙️ Urban Spatial Analysis & 3D Mapping
 
 ---
 
 ## 🛠️ Technical Expertise
 
+### 🌐 WebGIS & Geoportal Development
+
+<img src="https://img.shields.io/badge/WebGIS-Professional_Development-008F83?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Geoportal-Development-087EAB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Interactive_Maps-Development-00A896?style=for-the-badge"/>
+
+- Professional WebGIS Application Development
+- Geoportal Design & Development
+- Interactive Web Mapping
+- Geospatial Data Visualization
+- Web-Based Spatial Analysis
+- Geospatial Dashboard Development
+- GIS Data Integration
+- Interactive Layer Management
+- Spatial Information Systems
+
+### 💻 Front-End Development
+
 <div align="center">
-
-### Programming & Development
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github&theme=dark"/>
-
-### Front-End Development
-
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+</div>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Responsive_Design-0D1117?style=for-the-badge"/>
+- HTML5 & Semantic Markup
+- CSS3 & Modern Web Styling
+- JavaScript
+- Responsive Web Design
+- Interactive UI Development
+- Modern Web Interface Development
 
-### GIS & Remote Sensing
+### 🛰️ GIS & Remote Sensing
 
+<div align="center">
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white"/>
 <img src="https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/ENVI-245A80?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge"/>
-
-### Geospatial & Data Science Technologies
-
-<img src="https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Photogrammetry-286D8C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Geospatial_Data-00A896?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge"/>
-
 </div>
+
+### 🤖 Programming & Data Science
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github&theme=dark"/>
+</div>
+
+- Python Programming
+- Geospatial Data Processing
+- Machine Learning
+- Spatial Data Science
+- Database Management
+- Geospatial Automation
 
 ---
 
@@ -99,9 +119,9 @@ I am particularly interested in combining geospatial knowledge with modern web t
 
 <div align="center">
 
-**Six Collaborative Projects**
+**Six Collaborative Geospatial Projects**
 
-*Geospatial Intelligence · Remote Sensing · Spatial Analysis · GeoAI*
+*GeoAI · Remote Sensing · GIS · Spatial Intelligence*
 
 Click on any project image or title to explore its GitHub repository.
 
@@ -210,30 +230,105 @@ Click on any project image or title to explore its GitHub repository.
 
 ### 🤝 Collaboration & Contributions
 
-I have actively participated in six collaborative geospatial projects, contributing to technical development, geospatial workflows, and project implementation.
+I have actively participated in collaborative geospatial projects, contributing to technical development, geospatial workflows, spatial analysis, and project implementation.
 
-My focus is on collaborative development, practical implementation, and reproducible geospatial solutions.
+---
+
+## 🌐 WebGIS & Geoportal Engineering
+
+My specialization includes designing and developing professional web-based geospatial platforms and interactive Geoportals.
+
+### Core Development Areas
+
+- Professional WebGIS Systems
+- Geoportal Architecture & Development
+- Interactive Geospatial Applications
+- Web-Based GIS Analysis
+- Dynamic Geospatial Dashboards
+- Spatial Data Visualization
+- Geospatial Layer Management
+- Digital Mapping Solutions
+- Integration of Geospatial Data with Web Technologies
+
+*Building bridges between geospatial science and modern web applications.*
 
 ---
 
 ## 💻 Front-End Development
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-
 </div>
 
-I develop modern and responsive web interfaces with a focus on clean design, usability, and interactive user experiences.
+I develop modern, responsive, and interactive web interfaces with a focus on usability, visual design, and efficient user experiences.
 
 ### Areas of Focus
 
 - Responsive Web Design
-- HTML5 & Semantic Markup
-- CSS3 & Modern Styling
-- JavaScript & Interactive Interfaces
-- Website Layout & UI Development
-- Cross-Device Compatibility
+- HTML5 & CSS3
+- JavaScript Development
+- Interactive User Interfaces
+- Modern Website Layouts
+- Web Application Design
+
+---
+
+## 🔬 Research & Development
+
+<table>
+<tr>
+
+<td width="50%" align="center">
+
+### 🌍 GeoAI & Spatial Intelligence
+
+Intelligent geospatial modeling, spatial data science, and AI-driven geographic analysis.
+
+</td>
+
+<td width="50%" align="center">
+
+### 🌐 WebGIS & Geoportal Engineering
+
+Professional WebGIS platforms, interactive Geoportals, and web-based geospatial solutions.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" align="center">
+
+### 🛰️ Remote Sensing
+
+Satellite image processing, spectral analysis, and Earth observation.
+
+</td>
+
+<td width="50%" align="center">
+
+### 💻 Front-End Development
+
+Modern web interfaces, responsive layouts, and interactive digital experiences.
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## 📚 Academic & Professional Development
+
+- Geomatics Engineering
+- Geospatial Intelligence
+- GeoAI & Machine Learning
+- WebGIS & Geoportal Development
+- Remote Sensing & Earth Observation
+- GIS & Spatial Data Science
+- Python & Geospatial Programming
+- Front-End Development
 
 ---
 
@@ -274,69 +369,6 @@ width="100%">
 
 ---
 
-## 🔬 Research & Development
-
-<div align="center">
-
-<table>
-<tr>
-
-<td width="50%" align="center">
-
-### 🌍 GeoAI & Spatial Intelligence
-
-Geospatial data analysis, intelligent spatial modeling, and spatial data science.
-
-</td>
-
-<td width="50%" align="center">
-
-### 🛰️ Remote Sensing
-
-Satellite imagery processing, spectral analysis, and Earth observation.
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" align="center">
-
-### 🗺️ GIS Applications
-
-Spatial analysis, cartography, and geospatial databases.
-
-</td>
-
-<td width="50%" align="center">
-
-### 💻 Front-End Development
-
-Modern web interfaces, responsive layouts, and interactive digital experiences.
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
----
-
-## 📚 Academic & Professional Development
-
-- Geomatics Engineering
-- Geospatial Intelligence
-- Remote Sensing & Earth Observation
-- GIS & Spatial Data Science
-- GeoAI & Machine Learning
-- Python & Geospatial Programming
-- Front-End Development
-- Environmental & Urban Analysis
-
----
-
 ## 🌐 Connect With Me
 
 <div align="center">
@@ -353,6 +385,6 @@ Modern web interfaces, responsive layouts, and interactive digital experiences.
 
 ### EXPLORE · ANALYZE · DEVELOP · INNOVATE
 
-*Building intelligent geospatial solutions and modern digital experiences.*
+*Building intelligent geospatial systems and modern digital experiences.*
 
 </div>
