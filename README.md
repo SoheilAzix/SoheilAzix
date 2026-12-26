@@ -8,16 +8,16 @@
 ### 🎓 GEOMATICS ENGINEERING STUDENT
 **Shahid Beheshti University**
 
-### GeoAI & Spatial Intelligence | Remote Sensing | GIS
+### GeoAI | Geospatial Intelligence | GIS | Front-End Development
 
-*Transforming Geospatial Data into Intelligent Solutions*
+*Transforming Geospatial Data into Intelligent Digital Solutions*
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-GeoAI-00C8FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/REMOTE_SENSING-Earth_Observation-087EAB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GEOMATICS-Engineering-7B61FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Front_End-Development-7B61FF?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -35,24 +35,25 @@
 
 ## 👨‍🚀 About Me
 
-I am a **Geomatics Engineering student at Shahid Beheshti University**, passionate about GeoAI, Spatial Intelligence, Remote Sensing, and Geographic Information Systems.
+I am a **Geomatics Engineering student at Shahid Beheshti University**, passionate about GeoAI, Geospatial Intelligence, Remote Sensing, Geographic Information Systems, and Front-End Development.
 
 My academic and technical interests focus on integrating geospatial technologies, satellite Earth observation, spatial data science, and programming to develop intelligent solutions for real-world challenges.
 
-I am particularly interested in transforming complex spatial datasets into meaningful insights through geospatial analysis, machine learning, and modern programming workflows.
+Alongside my geospatial background, I work on **Front-End Development**, creating modern, responsive, and interactive web interfaces using HTML, CSS, and JavaScript.
 
-My long-term academic and professional interests include **Geospatial Intelligence, GeoAI, Earth Observation, and advanced spatial modeling**.
+I am particularly interested in combining geospatial knowledge with modern web technologies to create practical digital solutions and transform complex spatial datasets into meaningful insights.
 
-### 🎯 Research Interests
+### 🎯 Areas of Interest
 
-- 🌍 Spatial Intelligence & Geospatial Analysis
+- 🌍 Geospatial Intelligence & Spatial Analysis
 - 🛰️ Satellite Remote Sensing & Earth Observation
 - 🤖 GeoAI & Machine Learning
 - 🗺️ Geographic Information Systems (GIS)
-- 💻 Python & Geospatial Programming
+- 💻 Front-End Development
+- 🌐 Responsive Web Design & Interactive Interfaces
+- 🐍 Python & Geospatial Programming
 - 🌱 Environmental Monitoring & Vegetation Analysis
 - 🏙️ Urban Spatial Analysis & 3D Mapping
-- 📡 Hydrography & Geospatial Applications
 
 ---
 
@@ -63,6 +64,15 @@ My long-term academic and professional interests include **Geospatial Intelligen
 ### Programming & Development
 
 <img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github&theme=dark"/>
+
+### Front-End Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Responsive_Design-0D1117?style=for-the-badge"/>
 
 ### GIS & Remote Sensing
 
@@ -89,11 +99,11 @@ My long-term academic and professional interests include **Geospatial Intelligen
 
 <div align="center">
 
-### Six Collaborative Projects
+**Six Collaborative Projects**
 
 *Geospatial Intelligence · Remote Sensing · Spatial Analysis · GeoAI*
 
-**Click on any project image or title to explore its GitHub repository.**
+Click on any project image or title to explore its GitHub repository.
 
 </div>
 
@@ -141,7 +151,6 @@ My long-term academic and professional interests include **Geospatial Intelligen
 <a href="https://github.com/ReyhanehKhodashenas2003/tehran-urban-change-detection">View Repository ↗</a>
 
 </td>
-
 </tr>
 
 <tr>
@@ -207,6 +216,27 @@ My focus is on collaborative development, practical implementation, and reproduc
 
 ---
 
+## 💻 Front-End Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+
+</div>
+
+I develop modern and responsive web interfaces with a focus on clean design, usability, and interactive user experiences.
+
+### Areas of Focus
+
+- Responsive Web Design
+- HTML5 & Semantic Markup
+- CSS3 & Modern Styling
+- JavaScript & Interactive Interfaces
+- Website Layout & UI Development
+- Cross-Device Compatibility
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -250,6 +280,7 @@ width="100%">
 
 <table>
 <tr>
+
 <td width="50%" align="center">
 
 ### 🌍 GeoAI & Spatial Intelligence
@@ -265,24 +296,27 @@ Geospatial data analysis, intelligent spatial modeling, and spatial data science
 Satellite imagery processing, spectral analysis, and Earth observation.
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" align="center">
 
 ### 🗺️ GIS Applications
 
-Spatial analysis, cartography, geospatial databases, and GIS development.
+Spatial analysis, cartography, and geospatial databases.
 
 </td>
 
 <td width="50%" align="center">
 
-### 🏙️ 3D Geospatial Modeling
+### 💻 Front-End Development
 
-Digital terrain analysis, photogrammetry, and 3D mapping.
+Modern web interfaces, responsive layouts, and interactive digital experiences.
 
 </td>
+
 </tr>
 </table>
 
@@ -297,7 +331,8 @@ Digital terrain analysis, photogrammetry, and 3D mapping.
 - Remote Sensing & Earth Observation
 - GIS & Spatial Data Science
 - GeoAI & Machine Learning
-- Geospatial Programming
+- Python & Geospatial Programming
+- Front-End Development
 - Environmental & Urban Analysis
 
 ---
@@ -316,8 +351,8 @@ Digital terrain analysis, photogrammetry, and 3D mapping.
 
 <br/><br/>
 
-### EXPLORE · ANALYZE · INNOVATE
+### EXPLORE · ANALYZE · DEVELOP · INNOVATE
 
-*Building intelligent solutions for a spatially connected world.*
+*Building intelligent geospatial solutions and modern digital experiences.*
 
 </div>
