@@ -87,8 +87,6 @@ I am particularly interested in transforming complex spatial datasets into meani
 
 ---
 
----
-
 ## 🐍 Contribution Activity
 
 <div align="center">
@@ -107,56 +105,150 @@ I am particularly interested in transforming complex spatial datasets into meani
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured GeoAI Projects
 
 <div align="center">
 
-*Geospatial Intelligence · Earth Observation · Intelligent Mapping*
+*Six Connected Projects · Geospatial Intelligence · Earth Observation*
 
 </div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%" align="center" valign="top">
+
+### PROJECT 01
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-01.png" width="100%" alt="Project 01"/>
+
+**Environmental Inequality Analysis**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### PROJECT 02
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-02.png" width="100%" alt="Project 02"/>
+
+**Raster GIS & Remote Sensing**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### PROJECT 03
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-03.png" width="100%" alt="Project 03"/>
+
+**Urban Change Detection**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="33%" align="center" valign="top">
+
+### PROJECT 04
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-04.png" width="100%" alt="Project 04"/>
+
+**Tehran Accessibility Analysis**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### PROJECT 05
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-05.png" width="100%" alt="Project 05"/>
+
+**Geoportal Development**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### PROJECT 06
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-06.png" width="100%" alt="Project 06"/>
+
+**Land Cover Classification**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-GeoAI_Portfolio-00C8FF?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
+## 🌐 Research & Development
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
 
 ### 🌍 GeoAI & Spatial Analysis
 
 Geospatial data analysis and intelligent spatial modeling.
 
-**Technologies:** Python · GeoAI · GIS
-
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
 ### 🛰️ Remote Sensing
 
-Satellite imagery analysis, vegetation monitoring and Earth observation.
-
-**Technologies:** GEE · Sentinel-2 · NDVI
+Satellite imagery analysis and Earth observation.
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
 ### 🗺️ GIS Applications
 
 Spatial analysis, cartography and geospatial databases.
 
-**Technologies:** QGIS · ArcGIS · PostGIS
-
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
 ### 🏙️ 3D Geospatial Modeling
 
 Digital terrain analysis, photogrammetry and 3D mapping.
 
-**Technologies:** Python · GIS · Photogrammetry
-
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -167,8 +259,6 @@ Digital terrain analysis, photogrammetry and 3D mapping.
 <a href="https://github.com/SoheilAzix">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
-
-<!-- Add your LinkedIn and professional email here -->
 
 <br/><br/>
 
