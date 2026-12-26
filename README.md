@@ -5,15 +5,18 @@
 
 # SOHEIL AZIMI
 
-### Geomatics Engineer | GeoAI & Spatial Intelligence
+### 🎓 Geomatics Engineering Student
+**Shahid Beheshti University**
 
-**Remote Sensing · GIS · Python · Geospatial Data Science**
+### GeoAI & Spatial Intelligence | Remote Sensing | GIS
 
 *Turning Geospatial Data into Smart Solutions*
 
-[![GitHub](https://img.shields.io/badge/GitHub-SoheilAzix-0d1117?style=for-the-badge&logo=github)](https://github.com/SoheilAzix)
-[![GeoAI](https://img.shields.io/badge/Focus-GeoAI-00c8ff?style=for-the-badge)](https://github.com/SoheilAzix)
-[![GIS](https://img.shields.io/badge/Field-Geospatial-00d9b8?style=for-the-badge)](https://github.com/SoheilAzix)
+<img src="https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge"/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-SoheilAzix-0D1117?style=for-the-badge&logo=github)](https://github.com/SoheilAzix)
 
 </div>
 
@@ -21,17 +24,21 @@
 
 ## 👨‍🚀 About Me
 
-I am a Geomatics Engineer passionate about **GeoAI, Spatial Intelligence, Remote Sensing, and Geographic Information Systems (GIS).**
+I am a **Geomatics Engineering student at Shahid Beheshti University**, passionate about GeoAI, Spatial Intelligence, Remote Sensing, and Geographic Information Systems (GIS).
 
-My interests focus on integrating geospatial technologies, satellite Earth observation, spatial data science, and programming to develop intelligent solutions for real-world challenges.
+My academic interests and technical focus revolve around integrating geospatial technologies, satellite Earth observation, spatial data science, and programming to develop intelligent solutions for real-world challenges.
 
-I enjoy transforming complex spatial datasets into meaningful insights through geospatial analysis, machine learning, and modern programming workflows.
+I am particularly interested in transforming complex spatial datasets into meaningful insights through geospatial analysis, machine learning, and modern programming workflows.
 
-- 🌍 Geospatial Analysis & Spatial Intelligence
+### 🎯 Areas of Interest
+
+- 🌍 Spatial Intelligence & Geospatial Analysis
 - 🛰️ Satellite Remote Sensing & Earth Observation
 - 🤖 GeoAI & Machine Learning
-- 🗺️ GIS & Spatial Data Science
+- 🗺️ Geographic Information Systems (GIS)
 - 💻 Python & Geospatial Programming
+- 🌱 Environmental Monitoring & Vegetation Analysis
+- 🏙️ Urban Spatial Analysis & 3D Mapping
 
 ---
 
@@ -39,7 +46,7 @@ I enjoy transforming complex spatial datasets into meaningful insights through g
 
 <div align="center">
 
-### Programming & Data Science
+### Programming & Development
 
 <img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github&theme=dark" />
 
@@ -47,16 +54,18 @@ I enjoy transforming complex spatial datasets into meaningful insights through g
 
 <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white"/>
 <img src="https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/ENVI-245A80?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Remote%20Sensing-00A6A6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge"/>
 
 ### Geospatial Technologies
 
 <img src="https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Spatial%20Analysis-123C69?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Photogrammetry-286D8C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Geospatial%20Data-00A896?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Geospatial_Data-00A896?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge"/>
 
 </div>
 
@@ -66,11 +75,13 @@ I enjoy transforming complex spatial datasets into meaningful insights through g
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SoheilAzix&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SoheilAzix&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=SoheilAzix&theme=tokyonight&hide_border=true&background=0D1117" />
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=SoheilAzix&theme=tokyonight&hide_border=true&background=0D1117"/>
 
 </div>
 
@@ -80,17 +91,52 @@ I enjoy transforming complex spatial datasets into meaningful insights through g
 
 <div align="center">
 
-*Geospatial intelligence, Earth observation and intelligent mapping.*
+*Geospatial Intelligence · Earth Observation · Intelligent Mapping*
 
 </div>
 
-<!-- Add your real project repository links and descriptions here -->
+<table>
+<tr>
+<td width="50%">
 
-| Project | Description | Technology |
-|:---|:---|:---|
-| 🌍 GeoAI Projects | Intelligent geospatial analysis | Python · GeoAI |
-| 🛰️ Remote Sensing | Satellite imagery and Earth observation | GEE · RS |
-| 🗺️ GIS Applications | Spatial analysis and mapping | QGIS · ArcGIS |
+### 🌍 GeoAI & Spatial Analysis
+
+Geospatial data analysis and intelligent spatial modeling.
+
+**Technologies:** Python · GeoAI · GIS
+
+</td>
+<td width="50%">
+
+### 🛰️ Remote Sensing
+
+Satellite imagery analysis, vegetation monitoring and Earth observation.
+
+**Technologies:** GEE · Sentinel-2 · NDVI
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🗺️ GIS Applications
+
+Spatial analysis, cartography and geospatial databases.
+
+**Technologies:** QGIS · ArcGIS · PostGIS
+
+</td>
+<td width="50%">
+
+### 🏙️ 3D Geospatial Modeling
+
+Digital terrain analysis, photogrammetry and 3D mapping.
+
+**Technologies:** Python · GIS · Photogrammetry
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -104,6 +150,10 @@ I enjoy transforming complex spatial datasets into meaningful insights through g
 
 <!-- Add your LinkedIn and professional email here -->
 
-**Explore · Analyze · Innovate**
+<br/><br/>
+
+### Explore · Analyze · Innovate
+
+*Building intelligent solutions for a spatially connected world.*
 
 </div>
