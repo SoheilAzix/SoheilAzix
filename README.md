@@ -1,28 +1,35 @@
+<div align="center">
+
+<img src="./assets/cover.png" width="100%" alt="GeoAI Geomatics Banner"/>
 
 # SOHEIL AZIMI
 
 ### 🎓 Geomatics Engineering Student
 **Shahid Beheshti University**
 
-### 🌍 GeoAI & Spatial Intelligence | Remote Sensing | GIS
+### GeoAI & Spatial Intelligence | Remote Sensing | GIS
 
 *Turning Geospatial Data into Smart Solutions*
 
-![GeoAI](https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge)
-![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge)
-![GIS](https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge)
+<img src="https://img.shields.io/badge/Focus-GeoAI-00C8FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Remote_Sensing-Earth_Observation-087EAB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GIS-Spatial_Intelligence-008F83?style=for-the-badge"/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-SoheilAzix-0D1117?style=for-the-badge&logo=github)](https://github.com/SoheilAzix)
+
+</div>
 
 ---
 
 ## 👨‍🚀 About Me
 
-I am a Geomatics Engineering student at Shahid Beheshti University, passionate about GeoAI, Spatial Intelligence, Remote Sensing, and Geographic Information Systems.
+I am a **Geomatics Engineering student at Shahid Beheshti University**, passionate about GeoAI, Spatial Intelligence, Remote Sensing, and Geographic Information Systems (GIS).
 
-My academic and technical interests focus on integrating geospatial technologies, satellite Earth observation, spatial data science, and programming to develop intelligent solutions for real-world challenges.
+My academic interests and technical focus revolve around integrating geospatial technologies, satellite Earth observation, spatial data science, and programming to develop intelligent solutions for real-world challenges.
 
 I am particularly interested in transforming complex spatial datasets into meaningful insights through geospatial analysis, machine learning, and modern programming workflows.
 
-## 🎯 Areas of Interest
+### 🎯 Areas of Interest
 
 - 🌍 Spatial Intelligence & Geospatial Analysis
 - 🛰️ Satellite Remote Sensing & Earth Observation
@@ -36,123 +43,226 @@ I am particularly interested in transforming complex spatial datasets into meani
 
 ## 🛠️ Technical Stack
 
+<div align="center">
+
 ### Programming & Development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github&theme=dark" />
 
 ### GIS & Remote Sensing
 
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
-![ArcGIS](https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge)
-![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge)
-![ENVI](https://img.shields.io/badge/ENVI-245A80?style=for-the-badge)
-![Global Mapper](https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge)
-![Civil 3D](https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge)
+<img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white"/>
+<img src="https://img.shields.io/badge/ArcGIS-007AC2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ENVI-245A80?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Global_Mapper-245A80?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Civil_3D-CB333B?style=for-the-badge"/>
 
 ### Geospatial Technologies
 
-![GeoAI](https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge)
-![Spatial Analysis](https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge)
-![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-286D8C?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge)
+<img src="https://img.shields.io/badge/GeoAI-00C8FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Spatial_Analysis-123C69?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Photogrammetry-286D8C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Geospatial_Data-00A896?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-7B61FF?style=for-the-badge"/>
+
+</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SoheilAzix&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix&layout=compact&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SoheilAzix&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SoheilAzix&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SoheilAzix&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=SoheilAzix&theme=tokyonight&hide_border=true&background=0D1117"/>
+
+</div>
 
 ---
 
 ## 🐍 Contribution Activity
 
-![Contribution Snake](https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake-dark.svg)
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg">
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/SoheilAzix/SoheilAzix/output/github-snake.svg"
+    width="100%">
+</picture>
+
+</div>
 
 ---
 
 ## 🚀 Featured GeoAI Projects
 
-**Six Collaborative Projects · Geospatial Intelligence · Earth Observation**
+<div align="center">
 
-A collection of collaborative geospatial projects covering spatial analysis, satellite remote sensing, machine learning, environmental assessment, and Web GIS.
+*Six Connected Projects · Geospatial Intelligence · Earth Observation*
 
-### 01. Environmental Inequality Analysis
+</div>
 
-Geospatial assessment of environmental conditions and inequality across urban neighborhoods.
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
 
-**Technologies:** Python · QGIS · GeoPandas · Rasterio · Spatial Statistics
+### PROJECT 01
 
-Repository: [Project Repository](https://github.com/SoheilAzix/GeoAI-Portfolio)
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-01.png" width="100%" alt="Project 01"/>
 
-### 02. Raster GIS & Remote Sensing
+**Environmental Inequality Analysis**
 
-Satellite-based analysis and raster GIS workflows for Earth observation.
+<br/>
 
-**Technologies:** Sentinel-2 · Remote Sensing · GIS · Raster Analysis
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
 
-[View Repository](https://github.com/nahal-d/geoai-step-02)
+</td>
+<td width="33%" align="center" valign="top">
 
-### 03. Urban Change Detection
+### PROJECT 02
 
-Investigation of urban growth and spatiotemporal land-cover changes using satellite imagery.
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-02.png" width="100%" alt="Project 02"/>
 
-**Technologies:** Python · Sentinel-2 · GeoAI · Machine Learning
+**Raster GIS & Remote Sensing**
 
-[View Repository](https://github.com/ReyhanehKhodashenas2003/tehran-urban-change-detection)
+<br/>
 
-### 04. Tehran Accessibility Analysis
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
 
-Spatial accessibility assessment of essential urban services across Tehran's 22 municipal districts.
+</td>
+<td width="33%" align="center" valign="top">
 
-**Technologies:** Python · QGIS · ArcGIS · OpenStreetMap · Network Analysis
+### PROJECT 03
 
-[View Repository](https://github.com/MohammadMahdiPanahi/GeoAI-Project01_Tehran-Accessibility)
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-03.png" width="100%" alt="Project 03"/>
 
-### 05. Geoportal Development
+**Urban Change Detection**
 
-Collaborative development of an interactive web-based geospatial portal.
+<br/>
 
-**Technologies:** Web GIS · Geospatial Data · Web Development · Interactive Mapping
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
 
-[View Repository](https://github.com/rezakhodadoost/-Geoprotal)
+</td>
+</tr>
 
-### 06. Land Cover Classification
+<tr>
+<td width="33%" align="center" valign="top">
 
-Machine learning-based land-cover classification using satellite imagery and spatial validation.
+### PROJECT 04
 
-**Technologies:** Python · XGBoost · Sentinel-2 · Machine Learning · GeoAI
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-04.png" width="100%" alt="Project 04"/>
 
-[View Repository](https://github.com/hosseinbeiki/land_cover_classification)
+**Tehran Accessibility Analysis**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### PROJECT 05
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-05.png" width="100%" alt="Project 05"/>
+
+**Geoportal Development**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### PROJECT 06
+
+<img src="https://raw.githubusercontent.com/SoheilAzix/GeoAI-Portfolio/main/images/project-06.png" width="100%" alt="Project 06"/>
+
+**Land Cover Classification**
+
+<br/>
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">View Portfolio</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/SoheilAzix/GeoAI-Portfolio">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-GeoAI_Portfolio-00C8FF?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
 
 ---
 
-## 🔬 Research & Development
+## 🌐 Research & Development
 
-| Research Area | Focus |
-|---|---|
-| 🌍 GeoAI | Intelligent spatial modeling |
-| 🛰️ Remote Sensing | Satellite imagery and Earth observation |
-| 🗺️ GIS Applications | Spatial analysis and cartography |
-| 🌱 Environmental Monitoring | Vegetation and climate indicators |
-| 🏙️ 3D Geospatial Modeling | Terrain analysis and 3D mapping |
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🌍 GeoAI & Spatial Analysis
+
+Geospatial data analysis and intelligent spatial modeling.
+
+</td>
+<td width="50%" align="center">
+
+### 🛰️ Remote Sensing
+
+Satellite imagery analysis and Earth observation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 🗺️ GIS Applications
+
+Spatial analysis, cartography and geospatial databases.
+
+</td>
+<td width="50%" align="center">
+
+### 🏙️ 3D Geospatial Modeling
+
+Digital terrain analysis, photogrammetry and 3D mapping.
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/SoheilAzix)
+<div align="center">
 
----
+<a href="https://github.com/SoheilAzix">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+</a>
 
-**Explore · Analyze · Innovate**
+<br/><br/>
+
+### Explore · Analyze · Innovate
 
 *Building intelligent solutions for a spatially connected world.*
+
+</div>
